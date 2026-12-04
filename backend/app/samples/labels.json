@@ -1,0 +1,370 @@
+{
+  "inv-01-elbstrand.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "ES-2026-10417",
+      "invoiceDate": "2026-11-02",
+      "dueDate": "2026-12-02",
+      "supplierName": "Elbstrand Office Supply GmbH",
+      "supplierVatId": "DE812334556",
+      "iban": "DE08370400440532013100",
+      "currency": "EUR",
+      "netAmount": 639.6,
+      "vatAmount": 121.52,
+      "totalAmount": 761.12,
+      "purchaseOrderNumber": "PO-NH-7731"
+    }
+  },
+  "inv-02-kranich.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "RE-26-08812",
+      "invoiceDate": "2026-11-03",
+      "dueDate": "2026-11-17",
+      "supplierName": "Kranich Tank & Flotte GmbH",
+      "supplierVatId": "DE276154093",
+      "iban": "DE29370400440611220400",
+      "currency": "EUR",
+      "netAmount": 6637.8,
+      "vatAmount": 1261.18,
+      "totalAmount": 7898.98,
+      "purchaseOrderNumber": null
+    }
+  },
+  "inv-03-hafenblick.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "HB-2026-1187",
+      "invoiceDate": "2026-11-04",
+      "dueDate": "2026-11-18",
+      "supplierName": "Hafenblick Catering GmbH",
+      "supplierVatId": "DE301447268",
+      "iban": "DE97370400440718830200",
+      "currency": "EUR",
+      "netAmount": 2559.5,
+      "vatAmount": 267.01,
+      "totalAmount": 2826.51,
+      "purchaseOrderNumber": "NH-4471"
+    }
+  },
+  "inv-04-polder.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "PF-264409",
+      "invoiceDate": "2026-11-03",
+      "dueDate": "2026-12-03",
+      "supplierName": "Polder Freight B.V.",
+      "supplierVatId": "NL853207164B01",
+      "iban": "NL91ABNA0417164300",
+      "currency": "EUR",
+      "netAmount": 4314.4,
+      "vatAmount": 0.0,
+      "totalAmount": 4314.4,
+      "purchaseOrderNumber": "PO-NH-7790"
+    }
+  },
+  "inv-05-lumen.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "LCH-INV-005521",
+      "invoiceDate": "2026-11-01",
+      "dueDate": "2026-11-15",
+      "supplierName": "Lumen Cloud Hosting Ltd",
+      "supplierVatId": "IE9825613N",
+      "iban": "IE29AIBK93115212345678",
+      "currency": "EUR",
+      "netAmount": 1901.0,
+      "vatAmount": 0.0,
+      "totalAmount": 1901.0,
+      "purchaseOrderNumber": null
+    }
+  },
+  "inv-06-cloudline.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "CL-118204",
+      "invoiceDate": "2026-11-05",
+      "dueDate": "2026-12-05",
+      "supplierName": "Cloudline Analytics Inc.",
+      "supplierVatId": null,
+      "iban": null,
+      "currency": "USD",
+      "netAmount": 2400.0,
+      "vatAmount": 0.0,
+      "totalAmount": 2400.0,
+      "purchaseOrderNumber": null
+    }
+  },
+  "inv-07-donau.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "2026/DF/0934",
+      "invoiceDate": "2026-11-06",
+      "dueDate": "2026-12-06",
+      "supplierName": "Donau Fuhrpark Service GmbH",
+      "supplierVatId": "ATU68241357",
+      "iban": "AT611904300234573201",
+      "currency": "EUR",
+      "netAmount": 2137.2,
+      "vatAmount": 427.44,
+      "totalAmount": 2564.64,
+      "purchaseOrderNumber": "NH-4503"
+    }
+  },
+  "inv-08-moreau.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "FA-2026-00318",
+      "invoiceDate": "2026-11-07",
+      "dueDate": "2026-12-07",
+      "supplierName": "Atelier Moreau SARL",
+      "supplierVatId": "FR40303265045",
+      "iban": "FR1420041010050500013M02606",
+      "currency": "EUR",
+      "netAmount": 2212.0,
+      "vatAmount": 442.4,
+      "totalAmount": 2654.4,
+      "purchaseOrderNumber": null
+    }
+  },
+  "inv-09-vltava.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "VP-26-11-0277",
+      "invoiceDate": "2026-11-09",
+      "dueDate": "2026-12-09",
+      "supplierName": "Vltava Packaging s.r.o.",
+      "supplierVatId": "CZ27082440",
+      "iban": "CZ6508000000192000145399",
+      "currency": "EUR",
+      "netAmount": 3006.0,
+      "vatAmount": 0.0,
+      "totalAmount": 3006.0,
+      "purchaseOrderNumber": "PO-NH-7802"
+    }
+  },
+  "inv-10-elbstrand.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "ES-2026-10588",
+      "invoiceDate": "2026-11-10",
+      "dueDate": "2026-12-10",
+      "supplierName": "Elbstrand Office Supply GmbH",
+      "supplierVatId": "DE812334556",
+      "iban": "DE08370400440532013100",
+      "currency": "EUR",
+      "netAmount": 1091.7,
+      "vatAmount": 207.42,
+      "totalAmount": 1299.12,
+      "purchaseOrderNumber": "PO-NH-7815"
+    }
+  },
+  "inv-11-nordlicht.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "NGR-11-2026-044",
+      "invoiceDate": "2026-11-10",
+      "dueDate": "2026-11-24",
+      "supplierName": "Nordlicht Gebäudereinigung GmbH",
+      "supplierVatId": "DE287346159",
+      "iban": "DE20370400440822094100",
+      "currency": "EUR",
+      "netAmount": 2630.0,
+      "vatAmount": 499.7,
+      "totalAmount": 3139.7,
+      "purchaseOrderNumber": null
+    }
+  },
+  "inv-12-brueckner.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "BPS-26-3301",
+      "invoiceDate": "2026-11-11",
+      "dueDate": "2026-12-11",
+      "supplierName": "Brueckner Pallet Systems GmbH",
+      "supplierVatId": "DE314578902",
+      "iban": "DE36370400440935147400",
+      "currency": "EUR",
+      "netAmount": 3375.0,
+      "vatAmount": 641.25,
+      "totalAmount": 4016.25,
+      "purchaseOrderNumber": "PO-NH-7820"
+    }
+  },
+  "inv-13-kranich.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "RE-26-09140",
+      "invoiceDate": "2026-11-12",
+      "dueDate": "2026-11-26",
+      "supplierName": "Kranich Tank & Flotte GmbH",
+      "supplierVatId": "DE276154093",
+      "iban": "DE29370400440611220400",
+      "currency": "EUR",
+      "netAmount": 10317.52,
+      "vatAmount": 1960.33,
+      "totalAmount": 12277.85,
+      "purchaseOrderNumber": null
+    }
+  },
+  "inv-14-hafenblick.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "HB-2026-1203",
+      "invoiceDate": "2026-11-13",
+      "dueDate": null,
+      "supplierName": "Hafenblick Catering GmbH",
+      "supplierVatId": "DE301447268",
+      "iban": "DE97370400440718830200",
+      "currency": "EUR",
+      "netAmount": 444.0,
+      "vatAmount": 42.6,
+      "totalAmount": 486.6,
+      "purchaseOrderNumber": null
+    }
+  },
+  "inv-15-elbstrand-copy.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "ES-2026-10588",
+      "invoiceDate": "2026-11-10",
+      "dueDate": "2026-12-10",
+      "supplierName": "Elbstrand Office Supply GmbH",
+      "supplierVatId": "DE812334556",
+      "iban": "DE08370400440532013100",
+      "currency": "EUR",
+      "netAmount": 1091.7,
+      "vatAmount": 207.42,
+      "totalAmount": 1299.12,
+      "purchaseOrderNumber": "PO-NH-7815"
+    }
+  },
+  "inv-16-maaskant.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "INV/2026/0042",
+      "invoiceDate": "2026-11-14",
+      "dueDate": "2026-12-14",
+      "supplierName": "Maaskant Container Services B.V.",
+      "supplierVatId": "NL860114327B01",
+      "iban": "NL44RABO0123456789",
+      "currency": "EUR",
+      "netAmount": 640.0,
+      "vatAmount": 0.0,
+      "totalAmount": 640.0,
+      "purchaseOrderNumber": "PO-NH-7841"
+    }
+  },
+  "inv-17-polder-nl.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "PF-264511",
+      "invoiceDate": "2026-11-16",
+      "dueDate": "2026-11-30",
+      "supplierName": "Polder Freight B.V.",
+      "supplierVatId": "NL853207164B01",
+      "iban": "NL91ABNA0417164300",
+      "currency": "EUR",
+      "netAmount": 753.0,
+      "vatAmount": 0.0,
+      "totalAmount": 753.0,
+      "purchaseOrderNumber": null
+    }
+  },
+  "inv-18-thames.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "TGC-0172",
+      "invoiceDate": "2026-11-17",
+      "dueDate": "2026-12-17",
+      "supplierName": "Thames Gate Consulting Ltd",
+      "supplierVatId": "GB284917365",
+      "iban": "GB29NWBK60161331926819",
+      "currency": "GBP",
+      "netAmount": 3712.6,
+      "vatAmount": 0.0,
+      "totalAmount": 3712.6,
+      "purchaseOrderNumber": null
+    }
+  },
+  "inv-19-speicherstadt.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "H-77120",
+      "invoiceDate": "2026-11-18",
+      "dueDate": "2026-11-18",
+      "supplierName": "Hotel Speicherstadt Hamburg GmbH",
+      "supplierVatId": "DE299384712",
+      "iban": "DE69370400440447120900",
+      "currency": "EUR",
+      "netAmount": 338.0,
+      "vatAmount": 33.26,
+      "totalAmount": 371.26,
+      "purchaseOrderNumber": null
+    }
+  },
+  "inv-20-vltava.pdf": {
+    "docType": "invoice",
+    "expected": {
+      "invoiceNumber": "VP-26-11-0301",
+      "invoiceDate": "2026-11-19",
+      "dueDate": "2026-12-19",
+      "supplierName": "Vltava Packaging s.r.o.",
+      "supplierVatId": "CZ27082440",
+      "iban": "CZ6508000000192000145399",
+      "currency": "EUR",
+      "netAmount": 2034.0,
+      "vatAmount": 0.0,
+      "totalAmount": 2034.0,
+      "purchaseOrderNumber": "4500012345"
+    }
+  },
+  "cn-01-elbstrand.pdf": {
+    "docType": "credit_note",
+    "expected": {
+      "creditNoteNumber": "ES-CN-2026-0091",
+      "issueDate": "2026-11-12",
+      "originalInvoiceNumber": "ES-2026-10417",
+      "supplierName": "Elbstrand Office Supply GmbH",
+      "supplierVatId": "DE812334556",
+      "currency": "EUR",
+      "totalAmount": 139.28
+    }
+  },
+  "cn-02-kranich.pdf": {
+    "docType": "credit_note",
+    "expected": {
+      "creditNoteNumber": "GS-26-00417",
+      "issueDate": "2026-11-14",
+      "originalInvoiceNumber": "RE-26-08812",
+      "supplierName": "Kranich Tank & Flotte GmbH",
+      "supplierVatId": "DE276154093",
+      "currency": "EUR",
+      "totalAmount": 1190.0
+    }
+  },
+  "cn-03-lumen.pdf": {
+    "docType": "credit_note",
+    "expected": {
+      "creditNoteNumber": "LCH-CM-000318",
+      "issueDate": "2026-11-20",
+      "originalInvoiceNumber": "LCH-INV-005521",
+      "supplierName": "Lumen Cloud Hosting Ltd",
+      "supplierVatId": "IE9825613N",
+      "currency": "EUR",
+      "totalAmount": 145.0
+    }
+  },
+  "cn-04-moreau.pdf": {
+    "docType": "credit_note",
+    "expected": {
+      "creditNoteNumber": "AV-2026-0027",
+      "issueDate": "2026-11-21",
+      "originalInvoiceNumber": "FA-2026-00318",
+      "supplierName": "Atelier Moreau SARL",
+      "supplierVatId": "FR40303265045",
+      "currency": "EUR",
+      "totalAmount": 228.0
+    }
+  }
+}
