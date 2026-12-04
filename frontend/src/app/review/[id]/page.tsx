@@ -115,7 +115,7 @@ export default function ReviewTaskPage() {
     <AppShell>
       <PageHeader
         title={`Review: ${task.filename}`}
-        subtitle={`Model confidence ${pct(task.confidence)} · extracted by ${doc.extractions[0]?.model}`}
+        subtitle={`Document confidence ${pct(task.confidence)} after the rules · extracted by ${doc.extractions[0]?.model}`}
       />
       {task.status !== "open" ? (
         <Card>
