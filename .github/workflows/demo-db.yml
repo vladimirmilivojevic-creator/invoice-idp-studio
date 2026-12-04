@@ -33,7 +33,7 @@ jobs:
       - uses: actions/checkout@v7
       - name: Check the secret
         run: test -n "$DATABASE_URL" || { echo "Add the DATABASE_URL repository secret first"; exit 1; }
-      - uses: astral-sh/setup-uv@v10
+      - uses: astral-sh/setup-uv@v10.4.2
         with:
           enable-cache: true
           cache-dependency-glob: backend/uv.lock
