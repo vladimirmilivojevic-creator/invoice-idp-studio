@@ -1,0 +1,26 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+.coverage
+coverage.xml
+htmlcov/
+
+# local databases
+*.db
+
+# env files (API keys, database URLs)
+.env
+.env.*
+!.env.example
+
+# deployment
+.vercel
+
+# editors / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
