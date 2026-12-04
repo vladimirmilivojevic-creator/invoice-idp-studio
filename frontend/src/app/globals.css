@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-mono);
+}
+
+body {
+  @apply bg-slate-50 text-slate-900;
+}
+
+/* bpmn-js: elements a document passed, the element it is waiting in, and count badges */
+.idp-bpmn .djs-element.idp-passed .djs-visual > :nth-child(1) {
+  stroke: #0f766e !important;
+  stroke-width: 2.5px !important;
+}
+.idp-bpmn .djs-shape.idp-passed .djs-visual > :nth-child(1) {
+  fill: #f0fdfa !important;
+}
+.idp-bpmn .djs-shape.idp-current .djs-visual > :nth-child(1) {
+  fill: #fef3c7 !important;
+  stroke: #d97706 !important;
+}
+.idp-bpmn .djs-connection.idp-passed .djs-visual path {
+  stroke: #0f766e !important;
+  stroke-width: 2.5px !important;
+}
+.idp-count {
+  min-width: 22px;
+  padding: 1px 6px;
+  border-radius: 9999px;
+  background: #0f766e;
+  color: white;
+  font:
+    600 12px/18px var(--font-inter),
+    sans-serif;
+  text-align: center;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 0.2);
+}
+.idp-bpmn .bjs-powered-by {
+  opacity: 0.4;
+}
