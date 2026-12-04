@@ -1,0 +1,279 @@
+{
+ "model": "gemini-4-hydrogen",
+ "prompt_variant": "v2-field-prompts",
+ "responses": {
+  "add966263fd8b69ab24c1db6debc3cc4502ce39fd3a4cfe5d3faf99bd0cff705": {
+   "filename": "inv-01-elbstrand.pdf",
+   "output": {
+    "extractedFields": {
+     "invoiceNumber": "ES-2026-10417",
+     "invoiceDate": "2026-11-02",
+     "dueDate": "2026-12-02",
+     "supplierName": "Elbstrand Office Supply GmbH",
+     "supplierVatId": "DE 812 334 556",
+     "iban": "DE08 3704 0044 0532 0131 00",
+     "currency": "EUR",
+     "netAmount": 639.6,
+     "vatAmount": 121.52,
+     "totalAmount": 761.12,
+     "purchaseOrderNumber": "PO-NH-7731"
+    },
+    "fieldConfidence": {
+     "invoiceNumber": 1,
+     "invoiceDate": 1,
+     "dueDate": 1,
+     "supplierName": 1,
+     "supplierVatId": 1,
+     "iban": 1,
+     "currency": 1,
+     "netAmount": 1,
+     "vatAmount": 1,
+     "totalAmount": 1,
+     "purchaseOrderNumber": 1
+    }
+   },
+   "latency_ms": 45119,
+   "input_tokens": 1998,
+   "output_tokens": 489
+  },
+  "6b3d0b60dc2f4d3201175e262d187214f9cac50720b08680ba44e8f6ae604b41": {
+   "filename": "inv-02-kranich.pdf",
+   "output": {
+    "extractedFields": {
+     "invoiceNumber": "RE-26-08812",
+     "invoiceDate": "2026-11-03",
+     "dueDate": "2026-11-17",
+     "supplierName": "Kranich Tank & Flotte GmbH",
+     "supplierVatId": "DE276154093",
+     "iban": "DE29 3704 0044 0611 2204 00",
+     "currency": "EUR",
+     "netAmount": 6637.8,
+     "vatAmount": 1261.18,
+     "totalAmount": 7898.98,
+     "purchaseOrderNumber": null
+    },
+    "fieldConfidence": {
+     "invoiceNumber": 1,
+     "invoiceDate": 1,
+     "dueDate": 1,
+     "supplierName": 1,
+     "supplierVatId": 1,
+     "iban": 1,
+     "currency": 1,
+     "netAmount": 1,
+     "vatAmount": 1,
+     "totalAmount": 1,
+     "purchaseOrderNumber": 1
+    }
+   },
+   "latency_ms": 20851,
+   "input_tokens": 2003,
+   "output_tokens": 707
+  },
+  "e400226e0e14bae59c5decc9b1f04b6575b4f55b6fec154b091fe43e4d0e6e98": {
+   "filename": "inv-03-hafenblick.pdf",
+   "output": {
+    "extractedFields": {
+     "invoiceNumber": "HB-2026-1187",
+     "invoiceDate": "2026-11-04",
+     "dueDate": "2026-11-18",
+     "supplierName": "Hafenblick Catering GmbH",
+     "supplierVatId": "DE301447268",
+     "iban": "DE97 3704 0044 0718 8302 00",
+     "currency": "EUR",
+     "netAmount": 2559.5,
+     "vatAmount": 267.01,
+     "totalAmount": 2826.51,
+     "purchaseOrderNumber": "NH-4471"
+    },
+    "fieldConfidence": {
+     "invoiceNumber": 1,
+     "invoiceDate": 1,
+     "dueDate": 1,
+     "supplierName": 1,
+     "supplierVatId": 1,
+     "iban": 1,
+     "currency": 1,
+     "netAmount": 1,
+     "vatAmount": 0.98,
+     "totalAmount": 1,
+     "purchaseOrderNumber": 1
+    }
+   },
+   "latency_ms": 8738,
+   "input_tokens": 2037,
+   "output_tokens": 960
+  },
+  "babef41267ffd02af8ab1c7572bf89153b3374fe67735e9c2315606829fcad10": {
+   "filename": "inv-04-polder.pdf",
+   "output": {
+    "extractedFields": {
+     "invoiceNumber": "PF-264409",
+     "invoiceDate": "2026-11-03",
+     "dueDate": "2026-12-03",
+     "supplierName": "Polder Freight B.V.",
+     "supplierVatId": "NL853207164B01",
+     "iban": "NL91 ABNA 0417 1643 00",
+     "currency": "EUR",
+     "netAmount": 4314.4,
+     "vatAmount": 0,
+     "totalAmount": 4314.4,
+     "purchaseOrderNumber": "PO-NH-7790"
+    },
+    "fieldConfidence": {
+     "invoiceNumber": 1,
+     "invoiceDate": 1,
+     "dueDate": 1,
+     "supplierName": 1,
+     "supplierVatId": 1,
+     "iban": 1,
+     "currency": 1,
+     "netAmount": 1,
+     "vatAmount": 1,
+     "totalAmount": 1,
+     "purchaseOrderNumber": 1
+    }
+   },
+   "latency_ms": 3122,
+   "input_tokens": 1994,
+   "output_tokens": 505
+  },
+  "27f7bd364896a01fbfdaa69f740e08d9c7ae78d48155d4ae56569dabae36db1c": {
+   "filename": "inv-05-lumen.pdf",
+   "output": {
+    "extractedFields": {
+     "invoiceNumber": "LCH-INV-005521",
+     "invoiceDate": "2026-11-01",
+     "dueDate": "2026-11-15",
+     "supplierName": "Lumen Cloud Hosting Ltd",
+     "supplierVatId": "IE9825613N",
+     "iban": "IE29 AIBK 9311 5212 3456 78",
+     "currency": "EUR",
+     "netAmount": 1901.0,
+     "vatAmount": 0,
+     "totalAmount": 1901.0,
+     "purchaseOrderNumber": null
+    },
+    "fieldConfidence": {
+     "invoiceNumber": 1,
+     "invoiceDate": 1,
+     "dueDate": 1,
+     "supplierName": 1,
+     "supplierVatId": 1,
+     "iban": 1,
+     "currency": 1,
+     "netAmount": 1,
+     "vatAmount": 1,
+     "totalAmount": 1,
+     "purchaseOrderNumber": 1
+    }
+   },
+   "latency_ms": 7547,
+   "input_tokens": 1963,
+   "output_tokens": 1353
+  },
+  "512d1a07f7eb2631b8adfbd32e1434103a99309bf6f6a039269866016e0ce181": {
+   "filename": "inv-06-cloudline.pdf",
+   "output": {
+    "extractedFields": {
+     "invoiceNumber": "CL-118204",
+     "invoiceDate": "2026-11-05",
+     "dueDate": "2026-12-05",
+     "supplierName": "Cloudline Analytics Inc.",
+     "supplierVatId": null,
+     "iban": null,
+     "currency": "USD",
+     "netAmount": 2400,
+     "vatAmount": 0,
+     "totalAmount": 2400,
+     "purchaseOrderNumber": null
+    },
+    "fieldConfidence": {
+     "invoiceNumber": 0.99,
+     "invoiceDate": 0.95,
+     "dueDate": 0.95,
+     "supplierName": 0.99,
+     "supplierVatId": 0.99,
+     "iban": 0.99,
+     "currency": 0.99,
+     "netAmount": 0.99,
+     "vatAmount": 0.99,
+     "totalAmount": 0.99,
+     "purchaseOrderNumber": 0.99
+    }
+   },
+   "latency_ms": 5285,
+   "input_tokens": 1835,
+   "output_tokens": 653
+  },
+  "c2acf0135d19b614cb7fe557cf9ea0a1bf033a77b58f5baeccc8b92d77ee38f2": {
+   "filename": "inv-07-donau.pdf",
+   "output": {
+    "extractedFields": {
+     "invoiceNumber": "2026/DF/0934",
+     "invoiceDate": "2026-11-06",
+     "dueDate": "2026-12-06",
+     "supplierName": "Donau Fuhrpark Service GmbH",
+     "supplierVatId": "ATU68241357",
+     "iban": "AT61 1904 3002 3457 3201",
+     "currency": "EUR",
+     "netAmount": 2137.2,
+     "vatAmount": 427.44,
+     "totalAmount": 2564.64,
+     "purchaseOrderNumber": "NH-4503"
+    },
+    "fieldConfidence": {
+     "invoiceNumber": 1,
+     "invoiceDate": 1,
+     "dueDate": 1,
+     "supplierName": 1,
+     "supplierVatId": 1,
+     "iban": 1,
+     "currency": 1,
+     "netAmount": 1,
+     "vatAmount": 1,
+     "totalAmount": 1,
+     "purchaseOrderNumber": 1
+    }
+   },
+   "latency_ms": 39054,
+   "input_tokens": 1997,
+   "output_tokens": 563
+  },
+  "c03ce11ba0c361fcd90ff7ad56270df59173478ae018a7e4ac812b9f6fa9f836": {
+   "filename": "inv-08-moreau.pdf",
+   "output": {
+    "extractedFields": {
+     "invoiceNumber": "FA-2026-00318",
+     "invoiceDate": "2026-11-07",
+     "dueDate": "2026-12-07",
+     "supplierName": "Atelier Moreau SARL",
+     "supplierVatId": "FR40303265045",
+     "iban": "FR14 2004 1010 0505 0001 3M02 606",
+     "currency": "EUR",
+     "netAmount": 2212,
+     "vatAmount": 442.4,
+     "totalAmount": 2654.4,
+     "purchaseOrderNumber": null
+    },
+    "fieldConfidence": {
+     "invoiceNumber": 1,
+     "invoiceDate": 1,
+     "dueDate": 1,
+     "supplierName": 1,
+     "supplierVatId": 1,
+     "iban": 1,
+     "currency": 1,
+     "netAmount": 1,
+     "vatAmount": 1,
+     "totalAmount": 1,
+     "purchaseOrderNumber": 1
+    }
+   },
+   "latency_ms": 55244,
+   "input_tokens": 1990,
+   "output_tokens": 910
+  }
+ },
+ "recorded_at": "2026-12-04T20:12:40+00:00"
+}

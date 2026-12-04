@@ -167,8 +167,8 @@ async def seed_templates(db: AsyncSession, builder: User) -> dict[str, Template]
                 prompt_variant="v2-field-prompts",
                 review_threshold=0.8,
                 published_by_id=builder.id,
-                note="Field prompts and rules, after the eval bench showed calculated due dates "
-                "and the customer's VAT ID being picked.",
+                note="Field prompts and output rules, after the eval bench showed a US date read "
+                "day-first and a German date returned as printed instead of ISO.",
             ),
             TemplateVersion(
                 template_id=credit.id,

@@ -29,6 +29,7 @@ from app.services import load_labels, read_pdf  # noqa: E402
 
 FIELDS = {"invoice": INVOICE_FIELDS, "credit_note": CREDIT_NOTE_FIELDS}
 RATE_LIMIT_WAIT_SECONDS = 65
+ATTEMPTS = 4
 
 
 def list_models() -> None:
@@ -62,15 +63,17 @@ async def record(model: str, prompt_variant: str, delay: float, limit: int | Non
         if limit is not None and done >= limit:
             break
         text, _ = read_pdf(content)
-        for attempt in range(3):
+        for attempt in range(ATTEMPTS):
             try:
                 answer = await llm.call_live(model, prompt_variant, FIELDS[label["docType"]], text)
                 break
-            except llm.LLMError as exc:
-                if not str(exc).startswith("429") or attempt == 2:
+            except (llm.LLMError, httpx.HTTPError) as exc:
+                # 429 = rate limit, 5xx = model overloaded: both are worth waiting for
+                retry = str(exc)[:3] in {"429", "500", "503"} or isinstance(exc, httpx.TimeoutException)
+                if not retry or attempt == ATTEMPTS - 1:
                     print(f"{filename}: stopped ({str(exc)[:200]}). Run the script again later to continue.")
                     return
-                print(f"{filename}: rate limited, waiting {RATE_LIMIT_WAIT_SECONDS} s")
+                print(f"{filename}: {str(exc)[:3] or 'timeout'}, waiting {RATE_LIMIT_WAIT_SECONDS} s")
                 time.sleep(RATE_LIMIT_WAIT_SECONDS)
         responses[sha] = {
             "filename": filename,
